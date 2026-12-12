@@ -52,27 +52,7 @@
 </p>
 
 ## GitHub Activity
-
-<p align="center">
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=k1n3k0&show_icons=true&theme=default&hide_border=true"
-    alt="GitHub Stats"
-  />
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=k1n3k0&layout=compact&hide_border=true&theme=default"
-    alt="Top Languages"
-  />
-</p>
-
-<p align="center">
-  <img
-    width="80%"
-    src="https://github-readme-streak-stats.herokuapp.com/?user=s-sh1m0"
-    alt="GitHub Streak Stats"
-  />
-</p>
+[![k1n3k0's 2026 on GitHub](https://gitshine.com/api/wrapped-og?username=k1n3k0&year=2026)](https://gitshine.com/wrapped/k1n3k0)
 
 ---
 
