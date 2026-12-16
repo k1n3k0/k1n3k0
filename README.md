@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://k1nak0.pages.dev">
+  <a target="_blank" rel="noopener noreferrer" href="https://k1nak0.pages.dev">
     <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
 </p>
