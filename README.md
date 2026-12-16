@@ -1,13 +1,18 @@
-<h1 align="center">Hello, World! 👋</h1>
+ <h1 align="center">Hello, World! 👋</h1>
 
 <p align="center">
   <samp>Japan 🇯🇵 ・ Software Engineering ・ Security</samp>
 </p>
 
 <p align="center">
-  <img src="https://count.getloli.com/@k1n3k0" alt="Visitor Counter" />
+  <a href="https://k1nak0.pages.dev">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-181717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
 </p>
 
+<p align="center">
+  <img src="https://count.getloli.com/@k1n3k0" alt="Visitor Counter" />
+</p>
 
 ## Tech Stack
 
@@ -52,6 +57,7 @@
 </p>
 
 ## GitHub Activity
+
 [![k1n3k0's 2026 on GitHub](https://gitshine.com/api/wrapped-og?username=k1n3k0&year=2026)](https://gitshine.com/wrapped/k1n3k0)
 
 ---
